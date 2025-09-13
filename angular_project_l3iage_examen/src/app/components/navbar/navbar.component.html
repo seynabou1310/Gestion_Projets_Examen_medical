@@ -1,0 +1,13 @@
+<nav style="background-color:#007bff;color:white;padding:10px;">
+  <span style="font-weight:bold;font-size:20px;">Plateforme Médicale</span>
+  <span style="float:right;">
+    <!-- routerLink + (click) fallback -->
+    <a [routerLink]="['/signup']" (click)="go('/signup')" style="color:white;margin-right:10px;">Inscription</a>
+    <a [routerLink]="['/login']" (click)="go('/login')" style="color:white;margin-right:10px;">Connexion</a>
+    <a [routerLink]="['/search-doctors']" (click)="go('/search-doctors')" style="color:white;margin-right:10px;">Recherche Médecins</a>
+    <a [routerLink]="['/appointment']" (click)="go('/appointment')" style="color:white;margin-right:10px;">Prendre RDV</a>
+    <a [routerLink]="['/patient-history']" (click)="go('/patient-history')" style="color:white;margin-right:10px;">Historique</a>
+    <a [routerLink]="['/dashboard-patient']" (click)="go('/dashboard-patient')" style="color:white;margin-right:10px;">Dashboard Patient</a>
+    <a [routerLink]="['/dashboard-doctor']" (click)="go('/dashboard-doctor')" style="color:white;">Dashboard Médecin</a>
+  </span>
+</nav>

@@ -1,0 +1,23 @@
+<!-- src/app/pages/patient-history/patient-history.component.html -->
+<h2>Historique de mes rendez-vous</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Médecin</th>
+      <th>Spécialité</th>
+      <th>Date</th>
+      <th>Heure</th>
+      <th>Statut paiement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let rdv of appointments">
+      <td>{{ rdv.doctor_name }}</td>
+      <td>{{ rdv.specialty }}</td>
+      <td>{{ rdv.date }}</td>
+      <td>{{ rdv.time }}</td>
+      <td>{{ rdv.payment_status }}</td>
+    </tr>
+  </tbody>
+</table>

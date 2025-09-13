@@ -1,0 +1,32 @@
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.appointments-table th, .appointments-table td {
+  border: 1px solid #ddd;
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+.appointments-table th {
+  background-color: #007bff;
+  color: white;
+}
+.btn-validate {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  margin-right: 0.3rem;
+  cursor: pointer;
+}
+.btn-refuse {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+.btn-validate:hover, .btn-refuse:hover {
+  opacity: 0.8;
+}

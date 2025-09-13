@@ -1,0 +1,7 @@
+<div class="chat-box">
+  <div *ngFor="let msg of messages">
+    <p><b>{{ msg.sender }}:</b> {{ msg.text }}</p>
+  </div>
+  <input [(ngModel)]="newMessage" placeholder="Posez une question..." />
+  <button (click)="sendMessage()">Envoyer</button>
+</div>

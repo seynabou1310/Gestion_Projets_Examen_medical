@@ -1,0 +1,14 @@
+<!-- Navbar global -->
+<app-navbar></app-navbar>
+
+<!-- Zone de rendu des routes -->
+<main>
+  <router-outlet></router-outlet>
+</main>
+<h1>{{ title }}</h1>
+
+<ul>
+  <li *ngFor="let doctor of doctors">
+    {{ doctor.name }} - {{ doctor.specialty_id }}
+  </li>
+</ul>

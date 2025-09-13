@@ -1,0 +1,26 @@
+<h2>Prendre rendez-vous</h2>
+<form [formGroup]="appointmentForm" (ngSubmit)="onSubmit()">
+  <label>Médecin :</label>
+  <select formControlName="doctor">
+    <option value="">-- Choisir --</option>
+    <option *ngFor="let doc of doctors" [value]="doc.name">
+      {{ doc.name }} - {{ doc.specialty }}
+    </option>
+  </select>
+
+  <label>Date :</label>
+  <input type="date" formControlName="date" />
+
+  <label>Heure :</label>
+  <input type="time" formControlName="time" />
+
+  <label>Mode de paiement :</label>
+  <select formControlName="paymentMode">
+    <option value="">-- Choisir --</option>
+    <option *ngFor="let mode of paymentModes" [value]="mode">{{ mode }}</option>
+  </select>
+
+  <button type="submit">Confirmer le rendez-vous</button>
+</form>
+
+<p *ngIf="paymentStatus">Statut du paiement : {{ paymentStatus }}</p>
