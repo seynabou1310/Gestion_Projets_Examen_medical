@@ -1,0 +1,12 @@
+# Laravel
+plateforme-medicale/vendor/
+plateforme-medicale/node_modules/
+plateforme-medicale/.env
+plateforme-medicale/.env.*.local
+plateforme-medicale/phpunit.result.cache
+plateforme-medicale/public/storage
+plateforme-medicale/storage/*.key
+
+# Angular
+angular_project_l3iage_examen/node_modules/
+angular_project_l3iage_examen/dist
